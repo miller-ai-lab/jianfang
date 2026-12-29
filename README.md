@@ -4,7 +4,7 @@
 
 剪坊提供素材导入、时间线剪辑、视频预览、中文字幕、配乐混音、工程保存与 MP4 导出。当前为 **0.2.2 公开预览版**。
 
-[下载最新版 App](https://github.com/tuyetloanpham08-png/jianfang/releases/latest)
+[下载最新版 App](https://github.com/miller-ai-lab/jianfang/releases/latest)
 
 ## 主要功能
 
@@ -31,7 +31,7 @@
 
 ## 三步开始使用
 
-1. 打开 [Releases](https://github.com/tuyetloanpham08-png/jianfang/releases)，下载 `Jianfang-0.2.2-macOS.zip`，不要选源码压缩包。
+1. 打开 [Releases](https://github.com/miller-ai-lab/jianfang/releases)，下载 `Jianfang-0.2.2-macOS.zip`，不要选源码压缩包。
 2. 解压 ZIP，把 **剪坊.app** 拖进“应用程序”文件夹。
 3. 打开剪坊，选择“新建横版工程”“新建竖版工程”或“打开工程”。
 
@@ -67,7 +67,7 @@
 仓库不提交二进制测试媒体。首次源码构建前先生成内置演示素材：
 
 ```sh
-git clone https://github.com/tuyetloanpham08-png/jianfang.git
+git clone https://github.com/miller-ai-lab/jianfang.git
 cd jianfang
 python3 scripts/generate_fixtures.py
 zsh scripts/build_release_app.sh
